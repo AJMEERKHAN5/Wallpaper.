@@ -1,0 +1,2014 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AJMEER KHAN HACKER KING — Premium Wallpaper</title>
+
+<style>
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+:root{
+    --green:#00ff66;
+    --cyan:#00ffe0;
+    --lime:#8cff00;
+    --bg:#050708;
+    --panel:rgba(255,255,255,.055);
+    --panel2:rgba(255,255,255,.085);
+    --border:rgba(0,255,102,.20);
+    --text:#f4fff8;
+    --muted:#81968b;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    min-height:100vh;
+    color:var(--text);
+    font-family:
+        Inter,
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    background:
+        radial-gradient(
+            circle at 10% 5%,
+            rgba(0,255,102,.13),
+            transparent 28%
+        ),
+        radial-gradient(
+            circle at 90% 15%,
+            rgba(0,255,224,.09),
+            transparent 28%
+        ),
+        radial-gradient(
+            circle at 50% 100%,
+            rgba(140,255,0,.06),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #030505,
+            #07100c,
+            #050807,
+            #020303
+        );
+
+    overflow-x:hidden;
+}
+
+/* Ambient effects */
+
+body::before{
+    content:"";
+    position:fixed;
+    width:500px;
+    height:500px;
+    left:-250px;
+    top:20%;
+    border-radius:50%;
+    background:rgba(0,255,102,.08);
+    filter:blur(100px);
+    pointer-events:none;
+    z-index:-1;
+}
+
+body::after{
+    content:"";
+    position:fixed;
+    width:450px;
+    height:450px;
+    right:-220px;
+    bottom:10%;
+    border-radius:50%;
+    background:rgba(0,255,224,.07);
+    filter:blur(110px);
+    pointer-events:none;
+    z-index:-1;
+}
+
+/* HEADER */
+
+.header{
+    position:sticky;
+    top:0;
+    z-index:100;
+
+    padding:18px 5%;
+
+    border-bottom:1px solid rgba(0,255,102,.14);
+
+    background:
+        rgba(3,7,6,.78);
+
+    backdrop-filter:blur(24px);
+    -webkit-backdrop-filter:blur(24px);
+
+    box-shadow:
+        0 15px 50px rgba(0,0,0,.30);
+}
+
+.header-inner{
+    width:min(1400px,100%);
+    margin:auto;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
+}
+
+.brand{
+    display:flex;
+    align-items:center;
+    gap:13px;
+    min-width:fit-content;
+}
+
+.logo{
+    width:52px;
+    height:52px;
+
+    display:grid;
+    place-items:center;
+
+    border-radius:16px;
+
+    font-weight:1000;
+    font-size:19px;
+
+    color:#001508;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--green),
+            var(--cyan),
+            var(--lime)
+        );
+
+    box-shadow:
+        0 0 25px rgba(0,255,102,.30),
+        inset 0 1px 2px rgba(255,255,255,.7);
+}
+
+.brand-text h1{
+    font-size:clamp(17px,2.5vw,27px);
+    font-weight:1000;
+    letter-spacing:.7px;
+
+    color:#fff;
+
+    text-shadow:
+        0 0 8px rgba(0,255,102,.8),
+        0 0 25px rgba(0,255,102,.25);
+}
+
+.brand-text span{
+    display:block;
+    margin-top:3px;
+
+    font-size:11px;
+    letter-spacing:2px;
+    color:var(--muted);
+}
+
+/* Search */
+
+.search-wrap{
+    width:min(600px,100%);
+    position:relative;
+}
+
+.search-box{
+    display:flex;
+    align-items:center;
+
+    padding:5px;
+
+    border-radius:17px;
+
+    border:1px solid rgba(0,255,102,.22);
+
+    background:
+        rgba(255,255,255,.045);
+
+    backdrop-filter:blur(20px);
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,.06),
+        0 0 30px rgba(0,255,102,.04);
+}
+
+.search-box input{
+    flex:1;
+
+    min-width:0;
+
+    padding:14px 16px;
+
+    border:0;
+    outline:0;
+
+    background:transparent;
+
+    color:#fff;
+
+    font-size:15px;
+}
+
+.search-box input::placeholder{
+    color:#65766e;
+}
+
+.search-btn{
+    border:0;
+    cursor:pointer;
+
+    padding:13px 20px;
+
+    border-radius:13px;
+
+    font-weight:900;
+
+    color:#001b0b;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--green),
+            var(--cyan)
+        );
+
+    box-shadow:
+        0 0 20px rgba(0,255,102,.16);
+
+    transition:.25s;
+}
+
+.search-btn:hover{
+    transform:translateY(-2px);
+    box-shadow:
+        0 8px 25px rgba(0,255,102,.25);
+}
+
+/* HERO */
+
+.hero{
+    width:min(1400px,92%);
+    margin:55px auto 35px;
+
+    text-align:center;
+}
+
+.badge{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+
+    padding:8px 14px;
+
+    border-radius:999px;
+
+    border:1px solid rgba(0,255,102,.18);
+
+    background:rgba(0,255,102,.05);
+
+    color:#a7ffca;
+
+    font-size:11px;
+    letter-spacing:2px;
+}
+
+.badge-dot{
+    width:7px;
+    height:7px;
+    border-radius:50%;
+    background:var(--green);
+
+    box-shadow:
+        0 0 12px var(--green);
+}
+
+.hero h2{
+    margin-top:20px;
+
+    font-size:
+        clamp(34px,7vw,78px);
+
+    line-height:1.02;
+
+    font-weight:1000;
+
+    background:
+        linear-gradient(
+            90deg,
+            #fff,
+            var(--green),
+            var(--cyan),
+            #fff
+        );
+
+    background-size:250% auto;
+
+    -webkit-background-clip:text;
+    background-clip:text;
+
+    color:transparent;
+
+    animation:shine 6s linear infinite;
+
+    text-shadow:
+        0 0 35px rgba(0,255,102,.10);
+}
+
+@keyframes shine{
+    to{
+        background-position:250% center;
+    }
+}
+
+.hero p{
+    max-width:720px;
+    margin:18px auto 0;
+
+    color:var(--muted);
+
+    line-height:1.7;
+}
+
+/* TOOLBAR */
+
+.toolbar{
+    width:min(1400px,92%);
+    margin:0 auto 25px;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:15px;
+
+    flex-wrap:wrap;
+}
+
+.results-info{
+    color:#91a89c;
+    font-size:13px;
+}
+
+.results-info strong{
+    color:var(--green);
+}
+
+.view-buttons{
+    display:flex;
+    gap:8px;
+}
+
+.view-btn{
+    width:40px;
+    height:40px;
+
+    border:1px solid rgba(255,255,255,.10);
+    border-radius:12px;
+
+    background:rgba(255,255,255,.045);
+
+    color:#789086;
+
+    cursor:pointer;
+
+    transition:.2s;
+}
+
+.view-btn.active,
+.view-btn:hover{
+    color:var(--green);
+
+    border-color:rgba(0,255,102,.3);
+
+    background:rgba(0,255,102,.07);
+}
+
+/* GRID */
+
+.gallery{
+    width:min(1400px,92%);
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(
+            4,
+            minmax(0,1fr)
+        );
+
+    gap:20px;
+}
+
+.gallery.list{
+    grid-template-columns:1fr;
+}
+
+.gallery.list .wall-card{
+    display:grid;
+    grid-template-columns:300px 1fr;
+}
+
+.gallery.list .photo{
+    height:100%;
+    min-height:220px;
+}
+
+/* CARD */
+
+.wall-card{
+    position:relative;
+
+    overflow:hidden;
+
+    border-radius:23px;
+
+    border:1px solid rgba(255,255,255,.09);
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,255,255,.075),
+            rgba(255,255,255,.025)
+        );
+
+    backdrop-filter:blur(18px);
+
+    box-shadow:
+        0 20px 50px rgba(0,0,0,.35),
+        inset 0 1px 0 rgba(255,255,255,.05);
+
+    transition:
+        transform .3s,
+        border .3s,
+        box-shadow .3s;
+
+    animation:cardIn .5s ease both;
+}
+
+.wall-card:hover{
+    transform:translateY(-8px);
+
+    border-color:
+        rgba(0,255,102,.32);
+
+    box-shadow:
+        0 25px 60px rgba(0,0,0,.48),
+        0 0 30px rgba(0,255,102,.08);
+}
+
+@keyframes cardIn{
+    from{
+        opacity:0;
+        transform:translateY(18px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.photo-wrap{
+    position:relative;
+    overflow:hidden;
+}
+
+.photo{
+    width:100%;
+    height:290px;
+
+    object-fit:cover;
+
+    display:block;
+
+    transition:
+        transform .55s ease,
+        filter .35s;
+}
+
+.wall-card:hover .photo{
+    transform:scale(1.07);
+    filter:saturate(1.1);
+}
+
+.photo-overlay{
+    position:absolute;
+    inset:0;
+
+    display:flex;
+    align-items:flex-start;
+    justify-content:space-between;
+
+    padding:12px;
+
+    background:
+        linear-gradient(
+            to bottom,
+            rgba(0,0,0,.35),
+            transparent 35%,
+            rgba(0,0,0,.45)
+        );
+}
+
+.quality{
+    padding:6px 9px;
+
+    border-radius:9px;
+
+    font-size:10px;
+    font-weight:900;
+
+    letter-spacing:1px;
+
+    color:#b8ffd0;
+
+    background:
+        rgba(0,0,0,.55);
+
+    border:1px solid rgba(0,255,102,.22);
+
+    backdrop-filter:blur(10px);
+}
+
+.fav{
+    width:36px;
+    height:36px;
+
+    border:1px solid rgba(255,255,255,.14);
+
+    border-radius:11px;
+
+    color:#fff;
+
+    background:
+        rgba(0,0,0,.45);
+
+    cursor:pointer;
+
+    backdrop-filter:blur(10px);
+
+    transition:.2s;
+}
+
+.fav:hover,
+.fav.active{
+    color:#ff4d79;
+
+    border-color:
+        rgba(255,77,121,.35);
+}
+
+/* CONTENT */
+
+.card-content{
+    padding:17px;
+}
+
+.card-title{
+    font-size:15px;
+    font-weight:800;
+
+    color:#effff5;
+
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+}
+
+.photographer{
+    margin-top:7px;
+
+    font-size:12px;
+
+    color:#73877e;
+}
+
+.photographer a{
+    color:#9affbe;
+    text-decoration:none;
+}
+
+.card-actions{
+    display:flex;
+    gap:8px;
+
+    margin-top:15px;
+}
+
+.action-btn{
+    flex:1;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:7px;
+
+    min-height:40px;
+
+    padding:10px;
+
+    border-radius:12px;
+
+    text-decoration:none;
+
+    border:1px solid rgba(255,255,255,.10);
+
+    color:#d9eee2;
+
+    background:
+        rgba(255,255,255,.045);
+
+    font-size:12px;
+    font-weight:800;
+
+    cursor:pointer;
+
+    transition:.2s;
+}
+
+.action-btn:hover{
+    color:#001b0b;
+
+    border-color:transparent;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--green),
+            var(--cyan)
+        );
+
+    transform:translateY(-2px);
+}
+
+.download-btn{
+    color:#001b0b;
+
+    border:0;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--green),
+            #63ff98
+        );
+}
+
+/* LOADING */
+
+.loader{
+    width:min(1400px,92%);
+    margin:35px auto;
+
+    display:none;
+
+    justify-content:center;
+}
+
+.loader.show{
+    display:flex;
+}
+
+.spinner{
+    width:45px;
+    height:45px;
+
+    border-radius:50%;
+
+    border:3px solid rgba(255,255,255,.08);
+
+    border-top-color:var(--green);
+
+    border-right-color:var(--cyan);
+
+    animation:spin .8s linear infinite;
+}
+
+@keyframes spin{
+    to{
+        transform:rotate(360deg);
+    }
+}
+
+/* EMPTY */
+
+.empty{
+    width:min(700px,92%);
+    margin:50px auto;
+
+    display:none;
+
+    text-align:center;
+
+    padding:50px 25px;
+
+    border-radius:25px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    background:rgba(255,255,255,.035);
+}
+
+.empty.show{
+    display:block;
+}
+
+.empty-icon{
+    font-size:45px;
+    margin-bottom:15px;
+}
+
+.empty h3{
+    color:#fff;
+}
+
+.empty p{
+    margin-top:8px;
+    color:var(--muted);
+}
+
+/* SENTINEL */
+
+#sentinel{
+    height:80px;
+}
+
+/* FOOTER */
+
+.footer{
+    margin-top:60px;
+
+    padding:30px 20px;
+
+    text-align:center;
+
+    border-top:1px solid rgba(255,255,255,.07);
+
+    color:#63766d;
+
+    font-size:12px;
+}
+
+.footer strong{
+    color:#a9ffc5;
+}
+
+.footer a{
+    color:var(--green);
+    text-decoration:none;
+}
+
+/* MODAL */
+
+.modal{
+    position:fixed;
+    inset:0;
+
+    z-index:500;
+
+    display:none;
+    align-items:center;
+    justify-content:center;
+
+    padding:20px;
+
+    background:
+        rgba(0,0,0,.82);
+
+    backdrop-filter:blur(18px);
+}
+
+.modal.show{
+    display:flex;
+}
+
+.modal-inner{
+    position:relative;
+
+    width:min(1100px,100%);
+    max-height:92vh;
+
+    overflow:auto;
+
+    padding:12px;
+
+    border-radius:24px;
+
+    border:1px solid rgba(0,255,102,.25);
+
+    background:#050807;
+
+    box-shadow:
+        0 30px 100px rgba(0,0,0,.7),
+        0 0 50px rgba(0,255,102,.08);
+}
+
+.modal-img{
+    width:100%;
+    max-height:75vh;
+
+    object-fit:contain;
+
+    display:block;
+
+    border-radius:16px;
+}
+
+.close-modal{
+    position:absolute;
+
+    top:22px;
+    right:22px;
+
+    width:42px;
+    height:42px;
+
+    border-radius:50%;
+
+    border:1px solid rgba(255,255,255,.15);
+
+    color:#fff;
+
+    background:
+        rgba(0,0,0,.65);
+
+    cursor:pointer;
+
+    font-size:20px;
+
+    z-index:2;
+}
+
+.modal-tools{
+    display:flex;
+    justify-content:center;
+
+    gap:10px;
+
+    padding:12px;
+
+    flex-wrap:wrap;
+}
+
+/* TOAST */
+
+.toast{
+    position:fixed;
+
+    left:50%;
+    bottom:25px;
+
+    transform:
+        translate(-50%,20px);
+
+    z-index:700;
+
+    padding:13px 18px;
+
+    border-radius:14px;
+
+    border:1px solid rgba(0,255,102,.22);
+
+    color:#dffff0;
+
+    background:
+        rgba(5,12,9,.88);
+
+    backdrop-filter:blur(15px);
+
+    box-shadow:
+        0 15px 40px rgba(0,0,0,.4),
+        0 0 20px rgba(0,255,102,.08);
+
+    opacity:0;
+
+    pointer-events:none;
+
+    transition:.3s;
+}
+
+.toast.show{
+    opacity:1;
+    transform:translate(-50%,0);
+}
+
+/* MOBILE */
+
+@media(max-width:1100px){
+    .gallery{
+        grid-template-columns:
+            repeat(3,minmax(0,1fr));
+    }
+
+    .header-inner{
+        flex-wrap:wrap;
+    }
+
+    .search-wrap{
+        order:3;
+        width:100%;
+    }
+}
+
+@media(max-width:760px){
+    .gallery{
+        grid-template-columns:
+            repeat(2,minmax(0,1fr));
+
+        gap:13px;
+    }
+
+    .photo{
+        height:230px;
+    }
+
+    .hero{
+        margin-top:40px;
+    }
+
+    .gallery.list .wall-card{
+        grid-template-columns:1fr;
+    }
+}
+
+@media(max-width:480px){
+    .header{
+        padding:13px 12px;
+    }
+
+    .brand-text span{
+        display:none;
+    }
+
+    .logo{
+        width:45px;
+        height:45px;
+        border-radius:13px;
+        font-size:16px;
+    }
+
+    .gallery{
+        grid-template-columns:1fr;
+    }
+
+    .photo{
+        height:300px;
+    }
+
+    .hero h2{
+        font-size:39px;
+    }
+
+    .hero p{
+        font-size:13px;
+    }
+
+    .toolbar{
+        align-items:flex-start;
+        flex-direction:column;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header class="header">
+
+    <div class="header-inner">
+
+        <div class="brand">
+
+            <div class="logo">
+                AK
+            </div>
+
+            <div class="brand-text">
+
+                <h1>
+                    AJMEER KHAN HACKER KING
+                </h1>
+
+                <span>
+                    PREMIUM WALLPAPER NETWORK
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <div class="search-wrap">
+
+            <form
+                class="search-box"
+                id="searchForm"
+            >
+
+                <input
+                    id="searchInput"
+                    type="search"
+                    autocomplete="off"
+                    placeholder="Search cars, nature, anime, space..."
+                    aria-label="Search wallpapers"
+                >
+
+                <button
+                    class="search-btn"
+                    type="submit"
+                >
+                    🔎 SEARCH
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<main>
+
+    <section class="hero">
+
+        <div class="badge">
+
+            <span class="badge-dot"></span>
+
+            LIVE PEXELS WALLPAPER LIBRARY
+
+        </div>
+
+
+        <h2>
+            YOUR WALL.<br>
+            YOUR STYLE.
+        </h2>
+
+
+        <p>
+            Search millions of beautiful wallpapers and discover
+            high-quality photography from creators around the world.
+        </p>
+
+    </section>
+
+
+    <section class="toolbar">
+
+        <div
+            class="results-info"
+            id="resultsInfo"
+        >
+            Searching <strong>Hacker</strong>...
+        </div>
+
+
+        <div class="view-buttons">
+
+            <button
+                class="view-btn active"
+                id="gridBtn"
+                title="Grid view"
+            >
+                ▦
+            </button>
+
+            <button
+                class="view-btn"
+                id="listBtn"
+                title="List view"
+            >
+                ☰
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <section
+        class="gallery"
+        id="gallery"
+    ></section>
+
+
+    <div
+        class="loader"
+        id="loader"
+    >
+        <div class="spinner"></div>
+    </div>
+
+
+    <div
+        class="empty"
+        id="empty"
+    >
+
+        <div class="empty-icon">
+            🔍
+        </div>
+
+        <h3>
+            No Wallpapers Found
+        </h3>
+
+        <p>
+            Try another search phrase.
+        </p>
+
+    </div>
+
+
+    <div id="sentinel"></div>
+
+</main>
+
+
+<footer class="footer">
+
+    <p>
+        <strong>AJMEER KHAN HACKER KING</strong>
+        — Premium Wallpaper Experience
+    </p>
+
+    <p style="margin-top:8px">
+
+        Photos provided by
+
+        <a
+            href="https://www.pexels.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            Pexels
+        </a>
+
+    </p>
+
+</footer>
+
+
+<!-- IMAGE MODAL -->
+
+<div
+    class="modal"
+    id="modal"
+>
+
+    <div class="modal-inner">
+
+        <button
+            class="close-modal"
+            id="closeModal"
+        >
+            ×
+        </button>
+
+
+        <img
+            class="modal-img"
+            id="modalImg"
+            alt="Wallpaper preview"
+        >
+
+
+        <div class="modal-tools">
+
+            <a
+                class="action-btn download-btn"
+                id="modalDownload"
+                target="_blank"
+                rel="noopener noreferrer"
+                download
+            >
+                ⬇ DOWNLOAD HD
+            </a>
+
+            <button
+                class="action-btn"
+                id="modalShare"
+            >
+                ↗ SHARE
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<div
+    class="toast"
+    id="toast"
+>
+    Done
+</div>
+
+
+<script>
+
+/*
+=========================================================
+AJMEER KHAN HACKER KING
+PREMIUM PEXELS WALLPAPER ENGINE
+=========================================================
+*/
+
+const PEXELS_API_KEY =
+"42LCWPv8rp7ozqalvmYzm9loemhQiuPishy5lTl4PJFmy39OJfCjsSOJ";
+
+
+const API_URL =
+"https://api.pexels.com/v1/search";
+
+
+let currentQuery = "Hacker";
+
+let currentPage = 1;
+
+let totalResults = 0;
+
+let loadedResults = 0;
+
+let loading = false;
+
+let hasMore = true;
+
+let favorites =
+    JSON.parse(
+        localStorage.getItem("ajmeer_wallpaper_favorites") || "[]"
+    );
+
+
+const gallery =
+    document.getElementById("gallery");
+
+const loader =
+    document.getElementById("loader");
+
+const empty =
+    document.getElementById("empty");
+
+const searchInput =
+    document.getElementById("searchInput");
+
+const searchForm =
+    document.getElementById("searchForm");
+
+const resultsInfo =
+    document.getElementById("resultsInfo");
+
+const sentinel =
+    document.getElementById("sentinel");
+
+const modal =
+    document.getElementById("modal");
+
+const modalImg =
+    document.getElementById("modalImg");
+
+const modalDownload =
+    document.getElementById("modalDownload");
+
+const modalShare =
+    document.getElementById("modalShare");
+
+
+/* SEARCH */
+
+searchForm.addEventListener(
+    "submit",
+    function(event){
+
+        event.preventDefault();
+
+        const query =
+            searchInput.value.trim();
+
+        if(!query){
+            showToast("Please enter something to search.");
+            return;
+        }
+
+        startSearch(query);
+
+    }
+);
+
+
+/* START SEARCH */
+
+function startSearch(query){
+
+    currentQuery = query;
+
+    currentPage = 1;
+
+    totalResults = 0;
+
+    loadedResults = 0;
+
+    hasMore = true;
+
+    gallery.innerHTML = "";
+
+    empty.classList.remove("show");
+
+    resultsInfo.innerHTML =
+        `Searching <strong>${escapeHTML(query)}</strong>...`;
+
+    window.scrollTo({
+        top:0,
+        behavior:"smooth"
+    });
+
+    fetchWallpapers();
+
+}
+
+
+/* FETCH */
+
+async function fetchWallpapers(){
+
+    if(loading || !hasMore){
+        return;
+    }
+
+    loading = true;
+
+    loader.classList.add("show");
+
+
+    const params =
+        new URLSearchParams({
+
+            query: currentQuery,
+
+            page: currentPage,
+
+            per_page: 40,
+
+            orientation: "portrait"
+
+        });
+
+
+    try{
+
+        const response =
+            await fetch(
+                `${API_URL}?${params.toString()}`,
+                {
+                    method:"GET",
+
+                    headers:{
+                        Authorization:
+                            PEXELS_API_KEY
+                    }
+                }
+            );
+
+
+        if(!response.ok){
+
+            if(response.status === 429){
+
+                throw new Error(
+                    "Pexels API rate limit reached."
+                );
+
+            }
+
+            throw new Error(
+                `API error: ${response.status}`
+            );
+
+        }
+
+
+        const data =
+            await response.json();
+
+
+        totalResults =
+            Number(data.total_results || 0);
+
+
+        const photos =
+            Array.isArray(data.photos)
+                ? data.photos
+                : [];
+
+
+        if(
+            currentPage === 1 &&
+            photos.length === 0
+        ){
+
+            empty.classList.add("show");
+
+        }
+
+
+        photos.forEach(
+            photo => createCard(photo)
+        );
+
+
+        loadedResults += photos.length;
+
+
+        resultsInfo.innerHTML =
+            `
+            Showing
+            <strong>${loadedResults}</strong>
+            of
+            <strong>${totalResults.toLocaleString()}</strong>
+            wallpapers for
+            <strong>${escapeHTML(currentQuery)}</strong>
+            `;
+
+
+        /*
+        Pexels provides next_page when another
+        page exists. We use that to keep loading.
+        */
+
+        hasMore =
+            Boolean(data.next_page) &&
+            photos.length > 0;
+
+
+        currentPage++;
+
+
+    }catch(error){
+
+        console.error(error);
+
+        if(currentPage === 1){
+
+            gallery.innerHTML = "";
+
+            empty.classList.add("show");
+
+            empty.querySelector("h3").textContent =
+                "Unable to Load Wallpapers";
+
+            empty.querySelector("p").textContent =
+                error.message;
+
+        }else{
+
+            showToast(
+                "Could not load more wallpapers."
+            );
+
+        }
+
+    }finally{
+
+        loading = false;
+
+        loader.classList.remove("show");
+
+    }
+
+}
+
+
+/* CREATE CARD */
+
+function createCard(photo){
+
+    if(!photo || !photo.src){
+        return;
+    }
+
+
+    const card =
+        document.createElement("article");
+
+
+    card.className =
+        "wall-card";
+
+
+    const isFavorite =
+        favorites.includes(
+            String(photo.id)
+        );
+
+
+    const title =
+        photo.alt ||
+        "Premium Wallpaper";
+
+
+    const photographer =
+        photo.photographer ||
+        "Unknown Photographer";
+
+
+    const photographerURL =
+        photo.photographer_url ||
+        "https://www.pexels.com/";
+
+
+    const image =
+        photo.src.portrait ||
+        photo.src.large2x ||
+        photo.src.large ||
+        photo.src.original;
+
+
+    const original =
+        photo.src.original ||
+        image;
+
+
+    card.innerHTML = `
+
+        <div class="photo-wrap">
+
+            <img
+                class="photo"
+                src="${escapeAttr(image)}"
+                alt="${escapeAttr(title)}"
+                loading="lazy"
+                decoding="async"
+            >
+
+            <div class="photo-overlay">
+
+                <span class="quality">
+                    HD
+                </span>
+
+                <button
+                    class="fav ${isFavorite ? "active" : ""}"
+                    type="button"
+                    title="Favorite"
+                >
+                    ${isFavorite ? "♥" : "♡"}
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <div class="card-content">
+
+            <div
+                class="card-title"
+                title="${escapeAttr(title)}"
+            >
+                ${escapeHTML(title)}
+            </div>
+
+
+            <div class="photographer">
+
+                By
+
+                <a
+                    href="${escapeAttr(photographerURL)}"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    ${escapeHTML(photographer)}
+                </a>
+
+            </div>
+
+
+            <div class="card-actions">
+
+                <a
+                    class="action-btn download-btn"
+                    href="${escapeAttr(original)}"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    download
+                >
+                    ⬇ HD
+                </a>
+
+
+                <button
+                    class="action-btn preview-btn"
+                    type="button"
+                >
+                    ◉ View
+                </button>
+
+
+                <button
+                    class="action-btn share-btn"
+                    type="button"
+                >
+                    ↗ Share
+                </button>
+
+            </div>
+
+        </div>
+
+    `;
+
+
+    const favButton =
+        card.querySelector(".fav");
+
+
+    favButton.addEventListener(
+        "click",
+        function(){
+
+            toggleFavorite(
+                String(photo.id),
+                favButton
+            );
+
+        }
+    );
+
+
+    const previewButton =
+        card.querySelector(".preview-btn");
+
+
+    previewButton.addEventListener(
+        "click",
+        function(){
+
+            openModal(
+                image,
+                original,
+                title
+            );
+
+        }
+    );
+
+
+    const shareButton =
+        card.querySelector(".share-btn");
+
+
+    shareButton.addEventListener(
+        "click",
+        function(){
+
+            shareWallpaper(
+                photo.url ||
+                original,
+                title
+            );
+
+        }
+    );
+
+
+    gallery.appendChild(card);
+
+}
+
+
+/* FAVORITES */
+
+function toggleFavorite(
+    id,
+    button
+){
+
+    const index =
+        favorites.indexOf(id);
+
+
+    if(index >= 0){
+
+        favorites.splice(index,1);
+
+        button.classList.remove("active");
+
+        button.textContent = "♡";
+
+        showToast(
+            "Removed from favorites."
+        );
+
+    }else{
+
+        favorites.push(id);
+
+        button.classList.add("active");
+
+        button.textContent = "♥";
+
+        showToast(
+            "Added to favorites."
+        );
+
+    }
+
+
+    localStorage.setItem(
+        "ajmeer_wallpaper_favorites",
+        JSON.stringify(favorites)
+    );
+
+}
+
+
+/* MODAL */
+
+function openModal(
+    image,
+    original,
+    title
+){
+
+    modalImg.src = image;
+
+    modalImg.alt = title;
+
+    modalDownload.href = original;
+
+    modal.classList.add("show");
+
+    document.body.style.overflow =
+        "hidden";
+
+}
+
+
+function closeModal(){
+
+    modal.classList.remove("show");
+
+    document.body.style.overflow =
+        "";
+
+    modalImg.src = "";
+
+}
+
+
+document
+    .getElementById("closeModal")
+    .addEventListener(
+        "click",
+        closeModal
+    );
+
+
+modal.addEventListener(
+    "click",
+    function(event){
+
+        if(event.target === modal){
+
+            closeModal();
+
+        }
+
+    }
+);
+
+
+document.addEventListener(
+    "keydown",
+    function(event){
+
+        if(
+            event.key === "Escape" &&
+            modal.classList.contains("show")
+        ){
+
+            closeModal();
+
+        }
+
+    }
+);
+
+
+/* SHARE */
+
+async function shareWallpaper(
+    url,
+    title
+){
+
+    try{
+
+        if(
+            navigator.share
+        ){
+
+            await navigator.share({
+
+                title:
+                    `Wallpaper — ${title}`,
+
+                text:
+                    "Premium wallpaper from AJMEER KHAN HACKER KING",
+
+                url:url
+
+            });
+
+        }else{
+
+            await navigator.clipboard.writeText(
+                url
+            );
+
+            showToast(
+                "Wallpaper link copied."
+            );
+
+        }
+
+    }catch(error){
+
+        if(error.name !== "AbortError"){
+
+            showToast(
+                "Sharing cancelled."
+            );
+
+        }
+
+    }
+
+}
+
+
+/* MODAL SHARE */
+
+modalShare.addEventListener(
+    "click",
+    function(){
+
+        shareWallpaper(
+            modalDownload.href,
+            modalImg.alt || "Wallpaper"
+        );
+
+    }
+);
+
+
+/* VIEW MODE */
+
+const gridBtn =
+    document.getElementById("gridBtn");
+
+const listBtn =
+    document.getElementById("listBtn");
+
+
+gridBtn.addEventListener(
+    "click",
+    function(){
+
+        gallery.classList.remove("list");
+
+        gridBtn.classList.add("active");
+
+        listBtn.classList.remove("active");
+
+    }
+);
+
+
+listBtn.addEventListener(
+    "click",
+    function(){
+
+        gallery.classList.add("list");
+
+        listBtn.classList.add("active");
+
+        gridBtn.classList.remove("active");
+
+    }
+);
+
+
+/* INFINITE SCROLL */
+
+const observer =
+    new IntersectionObserver(
+        entries => {
+
+            if(
+                entries[0].isIntersecting
+            ){
+
+                fetchWallpapers();
+
+            }
+
+        },
+        {
+            rootMargin:"700px"
+        }
+    );
+
+
+observer.observe(sentinel);
+
+
+/* TOAST */
+
+let toastTimer;
+
+
+function showToast(message){
+
+    const toast =
+        document.getElementById("toast");
+
+
+    toast.textContent =
+        message;
+
+
+    toast.classList.add("show");
+
+
+    clearTimeout(toastTimer);
+
+
+    toastTimer =
+        setTimeout(
+            function(){
+
+                toast.classList.remove("show");
+
+            },
+            2400
+        );
+
+}
+
+
+/* SECURITY / TEXT HELPERS */
+
+function escapeHTML(value){
+
+    return String(value)
+        .replaceAll("&","&amp;")
+        .replaceAll("<","&lt;")
+        .replaceAll(">","&gt;")
+        .replaceAll('"',"&quot;")
+        .replaceAll("'","&#039;");
+
+}
+
+
+function escapeAttr(value){
+
+    return escapeHTML(value);
+
+}
+
+
+/* INITIAL SEARCH */
+
+searchInput.value =
+    "Hacker";
+
+
+startSearch("Hacker");
+
+</script>
+
+</body>
+</html>
